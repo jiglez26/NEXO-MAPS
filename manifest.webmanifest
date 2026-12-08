@@ -1,0 +1,10 @@
+{
+  "name": "NEXO MAPS",
+  "short_name": "NEXO MAPS",
+  "description": "Mapas y navegación",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07131f",
+  "theme_color": "#07131f",
+  "icons": []
+}
